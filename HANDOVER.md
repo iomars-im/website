@@ -148,9 +148,6 @@ Run in this order by `npm run prebuild`:
 6. `inject-solar.js`, band conditions placeholder on the homepage
 7. `build-commits.js`, recent changes list on the Technical page
 
-`build-solar.js` is dead code, left from an older approach. Ignore it or delete it, but do
-not add it back to the chain.
-
 ---
 
 ## 7. Traps worth knowing before you change anything

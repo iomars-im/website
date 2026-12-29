@@ -43,9 +43,6 @@ New to this repository? Read `HANDOVER.md` first, it covers standing the site up
 `<!-- TRAINING_LINKS_START -->` and friends). A dirty working tree after a build is correct and
 expected. Do not revert those diffs, they are the build output. Commit them.
 
-`build-solar.js` is orphaned. It was dropped from the chain at v1.8.0 when band conditions moved
-client-side. Do not wire it back in.
-
 ## Adding a page
 
 Three edits, not one. Miss the second and the page works in dev but 404s on Netlify.

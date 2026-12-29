@@ -1,2 +1,7 @@
-32e8945 - JavierIOM, 4 weeks ago : Prepare repository for handover to a new maintainer
-5edd7bd - JavierIOM, 4 weeks ago : Initial commit: IOMARS website v2.1.1
+2ed7127 - JavierIOM, 2 hours ago : Merge pull request #1 from iomars-im/update-committee-gavin-wilby
+aee2fed - Robert McKay, 6 days ago : Add Gavin Wilby to committee, update Keith Daniels to Training Officer
+b5efa10 - rm, 9 weeks ago : added October minutes
+3f5ae95 - rm, 9 weeks ago : Added October minutes
+c8a89e6 - Robert McKay, 4 months ago : Add meeting minutes: AGM 2025 and committee meetings Feb–Sep 2026
+32e8945 - JavierIOM, 5 months ago : Prepare repository for handover to a new maintainer
+5edd7bd - JavierIOM, 5 months ago : Initial commit: IOMARS website v2.1.1

@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.3] - 2026-12-29
+
+### Added
+- Gavin Wilby (2D0PEY) to the committee section on the homepage
+- Meeting minutes for the October 2026 committee meeting
+
+### Changed
+- Keith Daniels (GD5IOM) is now listed as Training Officer
+
+### Fixed
+- README now asks for Node 22 or higher, matching `.nvmrc` and `netlify.toml`
+
+### Removed
+- `build-solar.js`, unused since band conditions moved client-side in v1.8.0, along with its
+  leftover output `solar-banner.html` and the `xml2js` dependency only it needed
+
 ## [2.1.2] - 2026-09-12
 
 ### Added
