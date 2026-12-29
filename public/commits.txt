@@ -1,5 +1,6 @@
-e341089 - JavierIOM, 12 minutes ago : Tidy up: remove dead solar script, fix Node version, catch up changelog (v2.1.3)
-2ed7127 - JavierIOM, 2 hours ago : Merge pull request #1 from iomars-im/update-committee-gavin-wilby
+94c5719 - JavierIOM, 3 hours ago : Use plain iomars.im as the main address, fix share images (v2.1.4)
+e341089 - JavierIOM, 3 hours ago : Tidy up: remove dead solar script, fix Node version, catch up changelog (v2.1.3)
+2ed7127 - JavierIOM, 5 hours ago : Merge pull request #1 from iomars-im/update-committee-gavin-wilby
 aee2fed - Robert McKay, 6 days ago : Add Gavin Wilby to committee, update Keith Daniels to Training Officer
 b5efa10 - rm, 9 weeks ago : added October minutes
 3f5ae95 - rm, 9 weeks ago : Added October minutes
