@@ -85,19 +85,22 @@ Change site name**.
 
 Do this only once step 3 works on the `.netlify.app` URL.
 
-1. In Netlify: **Domain management**, **Add a domain**, enter `www.iomars.im`.
+1. In Netlify: **Domain management**, **Add a domain**, enter `iomars.im`. Netlify adds
+   `www.iomars.im` alongside it. Make sure `iomars.im` is the one marked as the primary domain,
+   so Netlify redirects `www` to it.
 2. Netlify shows the DNS records it wants. In Cloudflare, for the `iomars.im` zone:
-   - `www` as a **CNAME** to your Netlify site address.
-   - The apex `iomars.im` redirecting to `www`, using Cloudflare's flattening or a redirect
-     rule.
+   - The apex `iomars.im` as a **CNAME** to your Netlify site address. Cloudflare's CNAME
+     flattening makes this work at the apex.
+   - `www` as a **CNAME** to the same Netlify address.
    - If Cloudflare is proxying (orange cloud), set SSL/TLS encryption mode to **Full
      (strict)**. Anything less causes redirect loops.
 3. Wait for Netlify to issue the HTTPS certificate. Usually minutes, occasionally an hour.
 
-The site references `www.iomars.im` in `public/sitemap.xml` and `public/robots.txt`. If you
-end up on a different domain, update both.
+The main address is plain `iomars.im`, without `www`. It appears in `public/sitemap.xml`,
+`public/robots.txt` and the canonical and social sharing tags at the top of each page. If you
+end up on a different domain, update all of them.
 
-**Cutover note:** the old site keeps serving `www.iomars.im` until the DNS change propagates.
+**Cutover note:** the old site keeps serving `iomars.im` until the DNS change propagates.
 There is no downtime if you set your Netlify site up fully before switching DNS.
 
 ---

@@ -45,7 +45,7 @@ To allow someone to edit news:
 
 ### 4. Access the CMS
 
-Users can access the admin panel at: `https://www.iomars.im/admin/`
+Users can access the admin panel at: `https://iomars.im/admin/`
 - Click "Login with GitHub"
 - Authorize the application
 - Start adding news articles
@@ -54,7 +54,7 @@ Users can access the admin panel at: `https://www.iomars.im/admin/`
 
 ### For Administrators:
 
-1. Go to `https://www.iomars.im/admin/`
+1. Go to `https://iomars.im/admin/`
 2. Click "Login with GitHub"
 3. Authorize the application (first time only)
 4. Click "News" in the sidebar

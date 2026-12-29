@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.4] - 2026-12-29
+
+### Added
+- Canonical tag on the minutes page, the only page in the sitemap without one apart from
+  Technical, which is not indexed
+
+### Changed
+- The main address is now plain `iomars.im` everywhere, matching the live redirect from `www`:
+  canonical and social tags, sitemap, `robots.txt`, QRZ pages and the docs
+- `HANDOVER.md` domain steps now set up `iomars.im` as the primary domain, with `www`
+  redirecting to it
+
+### Fixed
+- Social share image on 10 pages pointed at `/public/favicon.png`, which does not exist on the
+  live site. Now `/favicon.png`
+
 ## [2.1.3] - 2026-12-29
 
 ### Added

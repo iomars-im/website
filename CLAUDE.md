@@ -1,7 +1,7 @@
 # IOMARS Project Guidelines
 
 Isle of Man Amateur Radio Society website. Vite multi-page site, Tailwind, vanilla JS,
-Decap CMS, hosted on Netlify at www.iomars.im.
+Decap CMS, hosted on Netlify at iomars.im.
 
 ## Writing style and tone
 

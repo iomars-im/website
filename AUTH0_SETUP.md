@@ -67,7 +67,7 @@ In Netlify Identity settings:
 
 ## Step 7: Committee Members Log In
 
-1. Committee members go to: https://www.iomars.im/admin/
+1. Committee members go to: https://iomars.im/admin/
 2. Click **Login**
 3. Enter their email and password
 4. They can now add/edit news articles
